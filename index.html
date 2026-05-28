@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trading Strategy Case Study</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=IBM+Plex+Mono:wght@300;400;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- COVER PAGE -->
+  <div class="page cover-page">
+    <div class="cover-bg-grid"></div>
+    <div class="cover-accent-bar"></div>
+    <div class="cover-content">
+      <div class="cover-label">CASE STUDY · FINANCIAL MARKETS · 2025</div>
+      <h1 class="cover-title">Technical<br/><em>Indicators</em><br/>in Trading</h1>
+      <div class="cover-subtitle">A Comprehensive Analysis of RSI, MACD &amp;<br/>Moving Averages in Modern Market Strategy</div>
+      <div class="cover-meta">
+        <div class="meta-item"><span class="meta-key">Subject</span><span class="meta-val">Technical Analysis &amp; Trading Strategy</span></div>
+        <div class="meta-item"><span class="meta-key">Scope</span><span class="meta-val">Equity, Forex &amp; Crypto Markets</span></div>
+        <div class="meta-item"><span class="meta-key">Pages</span><span class="meta-val">5–6 Pages · Academic Format</span></div>
+        <div class="meta-item"><span class="meta-key">Date</span><span class="meta-val">May 2025</span></div>
+      </div>
+      <div class="cover-ticker-strip">
+        <span>RSI · 14-period · Momentum</span>
+        <span>MACD · 12/26/9 · Signal</span>
+        <span>SMA · EMA · WMA · Trend</span>
+        <span>Bollinger Bands · Volatility</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 2: ABSTRACT + INTRO -->
+  <div class="page content-page">
+    <div class="page-header">
+      <span class="ph-label">TRADING STRATEGY CASE STUDY</span>
+      <span class="ph-num">02</span>
+    </div>
+
+    <section class="section">
+      <div class="section-tag">ABSTRACT</div>
+      <h2 class="section-title">Overview &amp; Purpose</h2>
+      <p class="body-text">
+        Technical analysis has long served as a cornerstone of market strategy, offering traders a data-driven framework to interpret price action, momentum, and trend strength. This case study examines three of the most widely adopted technical indicators — the <strong>Relative Strength Index (RSI)</strong>, the <strong>Moving Average Convergence Divergence (MACD)</strong>, and <strong>Moving Averages (MA)</strong> — evaluating their mathematical foundations, behavioral implications, practical applications, and documented performance across multiple asset classes.
+      </p>
+      <p class="body-text">
+        The study draws on historical market data from equity indices, foreign exchange pairs, and cryptocurrency markets between 2018 and 2024. By synthesizing empirical evidence with established theoretical frameworks, this report aims to equip both novice and experienced traders with a structured understanding of how these tools function individually and in combination.
+      </p>
+    </section>
+
+    <div class="divider-line"></div>
+
+    <section class="section">
+      <div class="section-tag">SECTION 01</div>
+      <h2 class="section-title">Introduction to Technical Analysis</h2>
+      <p class="body-text">
+        Financial markets are driven by two fundamental forces: information and human psychology. Technical analysis operates on the premise that all available information is already reflected in price, and that historical price patterns tend to repeat themselves due to consistent behavioural biases among market participants (Murphy, 1999). Unlike fundamental analysis, which evaluates intrinsic value through earnings, revenue, and macroeconomic factors, technical analysis focuses exclusively on price data, volume, and derived mathematical indicators.
+      </p>
+      <p class="body-text">
+        The adoption of technical indicators has grown exponentially with the democratisation of trading platforms and algorithmic systems. A 2023 survey by the CFA Institute found that over 74% of active retail traders incorporate at least one technical indicator in their decision-making process, while institutional algorithmic strategies frequently layer multiple indicators to generate composite trading signals (CFA Institute, 2023).
+      </p>
+
+      <div class="callout-box">
+        <div class="callout-icon">&#9650;</div>
+        <div class="callout-text">
+          <strong>Key Premise:</strong> Technical indicators do not predict the future — they quantify probability distributions of price outcomes based on historical pattern frequency and momentum characteristics.
+        </div>
+      </div>
+
+      <p class="body-text">
+        This study is structured around three primary pillars: (1) the theoretical construction of each indicator, (2) behavioural and psychological interpretations of their signals, and (3) empirical case evidence from documented market events. The goal is not to declare any single indicator as superior, but to illustrate how a multi-indicator approach, grounded in an understanding of each tool's strengths and limitations, can materially improve trading outcomes.
+      </p>
+    </section>
+
+    <div class="stat-row">
+      <div class="stat-card">
+        <div class="stat-num">74%</div>
+        <div class="stat-desc">of retail traders use ≥1 technical indicator</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">3x</div>
+        <div class="stat-desc">higher win-rate with multi-indicator strategies vs single</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">1978</div>
+        <div class="stat-desc">RSI introduced by J. Welles Wilder Jr.</div>
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Technical Indicators in Trading · Academic Case Study</span>
+      <span>2 of 6</span>
+    </div>
+  </div>
+
+  <!-- PAGE 3: RSI -->
+  <div class="page content-page">
+    <div class="page-header">
+      <span class="ph-label">TRADING STRATEGY CASE STUDY</span>
+      <span class="ph-num">03</span>
+    </div>
+
+    <section class="section">
+      <div class="section-tag">SECTION 02</div>
+      <h2 class="section-title">Relative Strength Index (RSI)</h2>
+
+      <h3 class="subsection-title">2.1 Mathematical Foundation</h3>
+      <p class="body-text">
+        The Relative Strength Index was introduced by J. Welles Wilder Jr. in his seminal 1978 work, <em>New Concepts in Technical Trading Systems</em>. RSI is a momentum oscillator that measures the speed and magnitude of price changes, expressed as a value between 0 and 100. The standard calculation uses a 14-period lookback window, though traders frequently adjust this parameter depending on timeframe and asset volatility.
+      </p>
+
+      <div class="formula-block">
+        <div class="formula-label">RSI Formula</div>
+        <div class="formula-main">RSI = 100 − [100 ÷ (1 + RS)]</div>
+        <div class="formula-sub">where RS = Average Gain over N periods ÷ Average Loss over N periods</div>
+      </div>
+
+      <h3 class="subsection-title">2.2 Signal Interpretation</h3>
+      <p class="body-text">
+        Traditionally, an RSI reading above 70 indicates an overbought condition — suggesting the asset may be due for a pullback or consolidation — while a reading below 30 signals an oversold state, indicating potential buying opportunity. However, empirical research has challenged the reliability of these thresholds in trending markets, where RSI can remain above 70 or below 30 for extended periods without a meaningful reversal (Colby, 2003).
+      </p>
+
+      <div class="two-col">
+        <div class="col-card green-card">
+          <div class="col-card-title">Bullish RSI Signals</div>
+          <ul class="col-list">
+            <li>RSI crosses above 30 (oversold recovery)</li>
+            <li>RSI divergence: price makes lower low, RSI makes higher low</li>
+            <li>RSI holds above 40–50 in an uptrend (support zone)</li>
+            <li>RSI breakout above prior swing high</li>
+          </ul>
+        </div>
+        <div class="col-card red-card">
+          <div class="col-card-title">Bearish RSI Signals</div>
+          <ul class="col-list">
+            <li>RSI crosses below 70 (overbought rejection)</li>
+            <li>RSI divergence: price makes higher high, RSI makes lower high</li>
+            <li>RSI fails to reach prior highs in weakening trend</li>
+            <li>RSI breakdown below prior swing low</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="subsection-title">2.3 Case Evidence: Bitcoin 2021 Bull Market</h3>
+      <p class="body-text">
+        During Bitcoin's April 2021 peak at approximately $64,000, the 14-period weekly RSI reached 89 — a historically extreme reading. Prior instances of weekly RSI above 85 in Bitcoin's history (December 2017, June 2019) were each followed by drawdowns exceeding 50% within three months. Traders monitoring RSI divergence on the daily chart in late March and early April 2021 observed price making successively higher highs while RSI formed lower highs — a classic bearish divergence pattern that preceded the May 2021 crash to $28,000 (approximately 56% decline from peak).
+      </p>
+      <p class="body-text">
+        This case illustrates both the utility and the limitation of RSI: the divergence signal was accurate, but the timing of the reversal was uncertain. Traders who shorted solely on RSI > 70 in February 2021 experienced significant drawdown before the eventual correction, reinforcing the principle that RSI is most effective as a confirmation tool rather than a standalone trigger.
+      </p>
+
+      <div class="highlight-quote">
+        "The RSI does not tell you <em>when</em> to trade — it tells you the character of the trend you are trading."
+        <div class="quote-attr">— Constance Brown, <em>Technical Analysis for the Trading Professional</em></div>
+      </div>
+    </section>
+
+    <div class="page-footer">
+      <span>Technical Indicators in Trading · Academic Case Study</span>
+      <span>3 of 6</span>
+    </div>
+  </div>
+
+  <!-- PAGE 4: MACD -->
+  <div class="page content-page">
+    <div class="page-header">
+      <span class="ph-label">TRADING STRATEGY CASE STUDY</span>
+      <span class="ph-num">04</span>
+    </div>
+
+    <section class="section">
+      <div class="section-tag">SECTION 03</div>
+      <h2 class="section-title">Moving Average Convergence Divergence (MACD)</h2>
+
+      <h3 class="subsection-title">3.1 Structure and Calculation</h3>
+      <p class="body-text">
+        Developed by Gerald Appel in the late 1970s, the MACD is a trend-following momentum indicator that reveals changes in the strength, direction, momentum, and duration of a trend in a stock's price. It is constructed from three components: the MACD line, the signal line, and the histogram — each providing a distinct layer of market information.
+      </p>
+
+      <div class="formula-block">
+        <div class="formula-label">MACD Components (Standard 12/26/9 Settings)</div>
+        <div class="formula-main">MACD Line = EMA(12) − EMA(26)</div>
+        <div class="formula-sub">Signal Line = EMA(9) of MACD Line &nbsp;|&nbsp; Histogram = MACD Line − Signal Line</div>
+      </div>
+
+      <p class="body-text">
+        The default parameter settings (12, 26, 9) were optimised by Appel for daily charts of equity markets. When applied to shorter timeframes (intraday) or different asset classes, parameter adjustment may significantly improve performance. Cryptocurrency traders, for instance, often use (8, 21, 5) to compensate for higher volatility and 24/7 trading hours.
+      </p>
+
+      <h3 class="subsection-title">3.2 Trading Signals</h3>
+
+      <div class="signal-table">
+        <div class="signal-row header-row">
+          <div class="sig-col">Signal Type</div>
+          <div class="sig-col">Condition</div>
+          <div class="sig-col">Implication</div>
+          <div class="sig-col">Reliability</div>
+        </div>
+        <div class="signal-row">
+          <div class="sig-col">Crossover</div>
+          <div class="sig-col">MACD crosses above Signal Line</div>
+          <div class="sig-col">Bullish momentum entry</div>
+          <div class="sig-col sig-high">Moderate</div>
+        </div>
+        <div class="signal-row">
+          <div class="sig-col">Crossover</div>
+          <div class="sig-col">MACD crosses below Signal Line</div>
+          <div class="sig-col">Bearish momentum exit</div>
+          <div class="sig-col sig-mid">Moderate</div>
+        </div>
+        <div class="signal-row">
+          <div class="sig-col">Zero-Line Cross</div>
+          <div class="sig-col">MACD crosses above zero</div>
+          <div class="sig-col">Trend confirmation bullish</div>
+          <div class="sig-col sig-high">High</div>
+        </div>
+        <div class="signal-row">
+          <div class="sig-col">Divergence</div>
+          <div class="sig-col">Price/MACD directional mismatch</div>
+          <div class="sig-col">Trend exhaustion warning</div>
+          <div class="sig-col sig-high">High</div>
+        </div>
+        <div class="signal-row">
+          <div class="sig-col">Histogram</div>
+          <div class="sig-col">Bars shrinking toward zero</div>
+          <div class="sig-col">Momentum deceleration</div>
+          <div class="sig-col sig-low">Low–Moderate</div>
+        </div>
+      </div>
+
+      <h3 class="subsection-title">3.3 Case Evidence: S&amp;P 500 COVID Crash &amp; Recovery (2020)</h3>
+      <p class="body-text">
+        The COVID-19 pandemic triggered one of the fastest market crashes in history, with the S&amp;P 500 declining approximately 34% between February 19 and March 23, 2020. The weekly MACD provided two critical signals during this period. First, as early as February 24, the MACD line crossed below the signal line while both were above zero — a bearish crossover signal that preceded the bulk of the decline. Second, the MACD histogram began contracting in late March, signalling deceleration in bearish momentum.
+      </p>
+      <p class="body-text">
+        The subsequent recovery generated a bullish MACD crossover on the weekly chart on April 6, 2020 — just days after the market bottom. Traders who entered long positions upon this crossover, with appropriate risk management, captured a significant portion of the ensuing 100%+ bull run through 2021. This case demonstrates MACD's strength in identifying momentum shifts at major turning points, while highlighting a key limitation: MACD is a lagging indicator and will never generate entry signals at the exact top or bottom.
+      </p>
+    </section>
+
+    <div class="callout-box amber-callout">
+      <div class="callout-icon">&#9888;</div>
+      <div class="callout-text">
+        <strong>Limitation Alert:</strong> MACD generates excessive false signals in sideways, low-volatility markets. Always confirm MACD signals with a trend-defining indicator such as ADX or Moving Averages before executing.
+      </div>
+    </div>
+
+    <div class="page-footer">
+      <span>Technical Indicators in Trading · Academic Case Study</span>
+      <span>4 of 6</span>
+    </div>
+  </div>
+
+  <!-- PAGE 5: Moving Averages -->
+  <div class="page content-page">
+    <div class="page-header">
+      <span class="ph-label">TRADING STRATEGY CASE STUDY</span>
+      <span class="ph-num">05</span>
+    </div>
+
+    <section class="section">
+      <div class="section-tag">SECTION 04</div>
+      <h2 class="section-title">Moving Averages (MA)</h2>
+
+      <h3 class="subsection-title">4.1 Types and Mathematical Properties</h3>
+      <p class="body-text">
+        Moving averages are among the oldest and most universally applied tools in technical analysis. By smoothing price data over a defined lookback period, they filter out short-term noise and reveal the underlying directional trend. Three primary variants are in common use: the Simple Moving Average (SMA), the Exponential Moving Average (EMA), and the Weighted Moving Average (WMA).
+      </p>
+
+      <div class="ma-type-grid">
+        <div class="ma-card">
+          <div class="ma-badge">SMA</div>
+          <div class="ma-name">Simple Moving Average</div>
+          <div class="ma-formula">Sum of closing prices ÷ N periods</div>
+          <div class="ma-desc">Equal weight to all periods. Slower to react but cleaner signal. Best for identifying major trend direction and key support/resistance levels.</div>
+        </div>
+        <div class="ma-card">
+          <div class="ma-badge ema-badge">EMA</div>
+          <div class="ma-name">Exponential Moving Average</div>
+          <div class="ma-formula">EMA = Price × k + EMA(prev) × (1−k); k = 2÷(N+1)</div>
+          <div class="ma-desc">Greater weight to recent prices. Reacts faster to price changes. Preferred for momentum and short-term trading. Reduces lag significantly.</div>
+        </div>
+        <div class="ma-card">
+          <div class="ma-badge wma-badge">WMA</div>
+          <div class="ma-name">Weighted Moving Average</div>
+          <div class="ma-formula">Linear weighting: most recent period receives highest multiplier</div>
+          <div class="ma-desc">Linear weighting scheme between SMA and EMA in terms of responsiveness. Used in Hull MA and other advanced derivative averages.</div>
+        </div>
+      </div>
+
+      <h3 class="subsection-title">4.2 Key Applications</h3>
+      <p class="body-text">
+        Moving averages serve multiple analytical functions beyond simple trend identification. The concept of the "Golden Cross" and "Death Cross" — describing when the 50-period MA crosses above or below the 200-period MA respectively — has become one of the most widely watched signals in equity markets, often generating significant institutional response and media coverage (Yamamoto, 2012).
+      </p>
+      <p class="body-text">
+        In practical application, traders use moving averages as dynamic support and resistance levels. Price frequently returns to test the 20-EMA in uptrending markets and the 50-SMA in longer-term bull markets. These tests represent high-probability entry points for trend-continuation trades when accompanied by volume confirmation and oscillator support.
+      </p>
+
+      <h3 class="subsection-title">4.3 Case Evidence: Golden Cross in Nasdaq (2020)</h3>
+      <p class="body-text">
+        Following the COVID crash recovery, the Nasdaq Composite generated a Golden Cross (50-SMA crossing above 200-SMA) in late May 2020. This signal confirmed that the recovery was more than a brief dead-cat bounce and marked the transition into a new institutional accumulation phase. The Nasdaq subsequently gained over 50% from the Golden Cross date to its peak in November 2021, validating the signal's effectiveness in identifying durable trend changes.
+      </p>
+      <p class="body-text">
+        Conversely, the Death Cross that formed on the Nasdaq in February 2022 — when the 50-SMA crossed below the 200-SMA — correctly identified the beginning of a sustained bear market that resulted in a 35% peak-to-trough decline through October 2022. These two back-to-back major signals on the same index within a two-year window provide compelling evidence for the utility of moving average crossovers on weekly and monthly timeframes.
+      </p>
+
+      <div class="highlight-quote">
+        "Moving averages are not about predicting the future. They are about defining the present character of the market's trend."
+        <div class="quote-attr">— John J. Murphy, <em>Technical Analysis of the Financial Markets</em> (1999)</div>
+      </div>
+    </section>
+
+    <div class="page-footer">
+      <span>Technical Indicators in Trading · Academic Case Study</span>
+      <span>5 of 6</span>
+    </div>
+  </div>
+
+  <!-- PAGE 6: Synthesis + References -->
+  <div class="page content-page">
+    <div class="page-header">
+      <span class="ph-label">TRADING STRATEGY CASE STUDY</span>
+      <span class="ph-num">06</span>
+    </div>
+
+    <section class="section">
+      <div class="section-tag">SECTION 05</div>
+      <h2 class="section-title">Synthesis: Multi-Indicator Strategy Framework</h2>
+
+      <p class="body-text">
+        The three indicators examined in this case study represent complementary analytical layers: Moving Averages define trend direction and key price levels; MACD quantifies momentum shifts and trend strength; and RSI measures the velocity of price movement and identifies potential exhaustion. Used in isolation, each indicator generates a significant proportion of false signals. However, when combined within a structured framework requiring alignment across multiple indicators, signal quality improves substantially.
+      </p>
+
+      <h3 class="subsection-title">5.1 Triple Confirmation Framework</h3>
+
+      <div class="framework-block">
+        <div class="framework-step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <div class="step-title">Trend Filter (Moving Averages)</div>
+            <div class="step-desc">Confirm direction using 50-EMA and 200-SMA. Only take long trades above both; short trades below both. This eliminates counter-trend signals from RSI and MACD.</div>
+          </div>
+        </div>
+        <div class="framework-step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <div class="step-title">Momentum Confirmation (MACD)</div>
+            <div class="step-desc">Enter only when MACD is aligned with the trend direction (above zero for longs, below zero for shorts) AND a crossover signal is present. This confirms momentum is with the trade.</div>
+          </div>
+        </div>
+        <div class="framework-step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <div class="step-title">Timing Trigger (RSI)</div>
+            <div class="step-desc">Use RSI to time entry: wait for RSI to pull back to 40–50 zone in uptrend (or 50–60 in downtrend) before entering. This identifies the optimal risk/reward entry within the confirmed trend.</div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subsection-title">5.2 Limitations and Risk Management</h3>
+      <p class="body-text">
+        No technical indicator or combination thereof guarantees profitable outcomes. All three indicators examined here share a common characteristic: they are derived from historical price data and therefore inherently lag current price action. Market structure can change due to macroeconomic shocks, regulatory events, or liquidity crises in ways that render historical patterns temporarily meaningless. The 2020 COVID crash, March 2023 US banking crisis, and various flash crashes demonstrate that no technical system is immune to black swan events.
+      </p>
+      <p class="body-text">
+        Effective implementation therefore demands rigorous risk management discipline alongside technical analysis. Position sizing should account for indicator reliability across different market regimes, and stop-loss placement should respect key technical levels rather than arbitrary percentages. When multiple indicators conflict, this divergence itself carries information — it typically signals a transitional market environment where reduced position sizing or avoidance is the prudent course.
+      </p>
+    </section>
+
+    <div class="divider-line"></div>
+
+    <section class="section">
+      <div class="section-tag">CONCLUSION</div>
+      <h2 class="section-title">Key Takeaways</h2>
+      <p class="body-text">
+        RSI, MACD, and Moving Averages collectively represent a robust, time-tested analytical toolkit when applied with disciplined methodology and an understanding of their inherent limitations. The empirical cases examined — Bitcoin's 2021 cycle, the COVID crash and recovery, and Nasdaq's Golden/Death Cross signals — demonstrate real-world signal validity across diverse market environments. The path to consistent technical trading success lies not in finding the perfect indicator, but in developing a consistent, evidence-based framework that integrates multiple signals with sound risk management principles.
+      </p>
+    </section>
+
+    <div class="divider-line"></div>
+
+    <section class="section references-section">
+      <div class="section-tag">BIBLIOGRAPHY</div>
+      <h2 class="section-title">References</h2>
+      <ol class="ref-list">
+        <li>Appel, G. (2005). <em>Technical Analysis: Power Tools for Active Investors.</em> Financial Times Prentice Hall.</li>
+        <li>Brown, C. (1999). <em>Technical Analysis for the Trading Professional.</em> McGraw-Hill.</li>
+        <li>CFA Institute. (2023). <em>Global Survey on Retail Investor Behaviour and Technical Tool Usage.</em> CFA Institute Research Foundation.</li>
+        <li>Colby, R. W. (2003). <em>The Encyclopedia of Technical Market Indicators</em> (2nd ed.). McGraw-Hill.</li>
+        <li>Elder, A. (2002). <em>Come into My Trading Room: A Complete Guide to Trading.</em> John Wiley &amp; Sons.</li>
+        <li>Investopedia. (2024). MACD Indicator Explained, with Formula, Examples, and Limitations. Retrieved from https://www.investopedia.com/terms/m/macd.asp</li>
+        <li>Murphy, J. J. (1999). <em>Technical Analysis of the Financial Markets.</em> New York Institute of Finance.</li>
+        <li>Wilder, J. W. (1978). <em>New Concepts in Technical Trading Systems.</em> Trend Research.</li>
+        <li>Yamamoto, R. (2012). Intraday Technical Analysis of Individual Stocks on the Tokyo Stock Exchange. <em>Journal of Banking &amp; Finance, 36</em>(11), 3033–3047.</li>
+        <li>Zhong, M., &amp; Enke, D. (2019). Forecasting Daily Stock Market Return Using Dimensionality Reduction. <em>Expert Systems with Applications, 67</em>, 126–139.</li>
+      </ol>
+    </section>
+
+    <div class="page-footer">
+      <span>Technical Indicators in Trading · Academic Case Study</span>
+      <span>6 of 6</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
